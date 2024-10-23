@@ -11,4 +11,5 @@ These are Presidential Family, then backup, then speaker
 2 - Fjelldal => Eikholm => Hjerteknus
 1 - Hjerteblomst => Gjerteblomst -> Tårestein
 4 - Skyggeberg => Skyggesang => Mørkheim 
-https://cdn.discordapp.com/attachments/1266098621917564991/1295419998134734918/image.png?ex=67192163&is=6717cfe3&hm=dcfd7c0a79a5735a8b3ac3d0637c9b519f3d8d2529dacc7394cfff6e0836b78a&
+![MapWithNums](https://github.com/user-attachments/assets/d639c0e9-988a-42a1-9b82-bb7febc7a82f)
+
