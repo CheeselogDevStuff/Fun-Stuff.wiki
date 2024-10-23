@@ -8,7 +8,9 @@ Now, there are 4 MAIN tribes or clans. They're very tightnit, and each have thei
 (See Map below)
 These are Presidential Family, then backup, then speaker
 3 - Veivokter => Kjærlighet => Vinterhart
+
 2 - Fjelldal => Eikholm => Hjerteknus
+
 1 - Hjerteblomst => Gjerteblomst -> Tårestein
 4 - Skyggeberg => Skyggesang => Mørkheim 
 ![MapWithNums](https://github.com/user-attachments/assets/d639c0e9-988a-42a1-9b82-bb7febc7a82f)
