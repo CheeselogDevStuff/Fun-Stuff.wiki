@@ -39,7 +39,7 @@ Astrid asked Tod to just travel with her to Fjelldal's clan where the tournament
 
 However, when they got there, Sten was apprently in a mood, and kept aggravating Tod. Astrid finally said "Alright. If you're going to fight, at least use your hands" and Sten's ego lead him to say "Alright, fine. You can even take your place if you win" so they fought, and Tod actually won! It surprised all 3 of them, honestly. It was the first time he'd beaten Sten. But Sten's word was true. So Tod stepped in, fought his way towards the top, AND HAD TO FIGHT ASTRID. Sten was actually so incredibly proud of his younger brother. Before his fight with Astrid, he gave him some pointers on fighting Astrid and hyped him up. Although Tod thought it probably didn't matter. Astrid was a Hjerteblomst after all. 
 
-But it didn't matter. THey were to fight. 
+But it didn't matter. They were to fight. 
 
 He stepped into the ring, and for the first time, noticed how beautiful Astrid truly was. They locked eyes, paused for a moment, smiled at each other, but then Astrid lost the smile and pounced quicker than he's ever noticed. She was absolutely DESTROYING Tod, but the advice from Sten was about an opening he had seen, but never been able to exploit. Tod was able to get just ONE split second when Astrid let her guard down, got one lucky hit, and Astrid was out cold. That was it. Tod's strength and one lucky hit was enough for him to win the tournament. The crowd went incredibly silent for what felt like an eternity, then ERUPTED louder than he could ever imagine. Tod could not believe that he actually won. What did this mean. He weirdly wasn't sure if he even WANTED to go. He just wanted to compete. 
 
