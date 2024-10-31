@@ -34,6 +34,8 @@ Skyggesang = Shadow Song </br>
 
 Mørkheim = Dark Home </br>
 
+### Individuals
+
 Todorik = Bringer of change or Gifted Ruler depending on who you ask (One I made up, one I just googled. I like Bringer of Change. Sounds cool) </br>
 
 Astrid = Divinely Beautiful </br>
