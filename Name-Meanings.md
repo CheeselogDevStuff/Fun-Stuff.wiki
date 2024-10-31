@@ -22,3 +22,4 @@ Astrid = Divinely Beautiful
 Sten = Stone
 Freya = Goddess of love, beauty, and war 
 Viggo = Battle or War
+Solveig = Sun Strength 
