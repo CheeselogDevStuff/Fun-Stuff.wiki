@@ -44,3 +44,9 @@ But it didn't matter. THey were to fight.
 He stepped into the ring, and for the first time, noticed how beautiful Astrid truly was. They locked eyes, paused for a moment, smiled at each other, but then Astrid lost the smile and pounced quicker than he's ever noticed. She was absolutely DESTROYING Tod, but the advice from Sten was about an opening he had seen, but never been able to exploit. Tod was able to get just ONE split second when Astrid let her guard down, got one lucky hit, and Astrid was out cold. That was it. Tod's strength and one lucky hit was enough for him to win the tournament. The crowd went incredibly silent for what felt like an eternity, then ERUPTED louder than he could ever imagine. Tod could not believe that he actually won. What did this mean. He weirdly wasn't sure if he even WANTED to go. He just wanted to compete. 
 
 He never told Astrid his thought about her beauty though. Still never does before he leave. He keeps it to himself. 
+
+### Family
+Freya - Mother (Maiden name Hjerteblomst, but she's now a Tårestein after marrying Viggo)
+Viggo - Father
+Sten - Brother
+Solveig - Cousin who Tod looks up to more than anyone outside of immediate family. Role model.
