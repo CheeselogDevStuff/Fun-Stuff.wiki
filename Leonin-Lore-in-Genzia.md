@@ -4,7 +4,7 @@ The Leonin are proud and resilient race. There are are some disagreements on ori
 
 They're a tribal society, which in Genzia is separated into 4 distinct tribes. Each with its own traditions, values, etc. They live in close-knit, self-governing clans which are scattered around the lower part of Genzia. While their villages are relatively small, they're deeply connected to both their environment and one another. They not only survive, but thrive in spite of their history of isolation and Talsaari disdain. 
 
-# GOVERNMENT: 
+## GOVERNMENT: 
 Every 2 years, the tribes hold grand tournaments to determine their leaders. 
 Each family submits a "Champion" to fight on their behalf, and then the outcome shapes their political structure. The top 3 champion's families take on the following leadership roles:
 - Champion of the Tribe (Leader or President-like): The first place victor's family is assumed as the most important. So, then the head of the family is that main role. If there are arguments about "The head of the family" then that's within the family to work out. If they can't, they won't be accepted into leadership.
