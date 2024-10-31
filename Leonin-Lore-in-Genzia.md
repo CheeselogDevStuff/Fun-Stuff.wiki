@@ -46,7 +46,7 @@ He stepped into the ring, and for the first time, noticed how beautiful Astrid t
 He never told Astrid his thought about her beauty though. Still never does before he leave. He keeps it to himself. 
 
 ### Family
-Freya - Mother (Maiden name Hjerteblomst, but she's now a Tårestein after marrying Viggo)
-Viggo - Father
-Sten - Brother
-Solveig - Cousin who Tod looks up to more than anyone outside of immediate family. Role model.
+Freya - Mother (Maiden name Hjerteblomst, but she's now a Tårestein after marrying Viggo) - Freya used to be the center of every room she walked into, but now she's having to cope with the fact that she's not that person anymore. Much of her fire is gone, and she has to let others take the reigns more now. 
+Viggo - Father - Strong and quiet. He's well respected, and generally is the head of the family. No one often questions him when he speaks, but he's getting older, so he has become more reserved. 
+Sten - Brother. Stoic build, generally viewed as the strongest of the family. His downfall is his ego. He's strong, intelligent, but often thinks of himself as too much, leading to him having shortcomings he otherwise wouldn't have. (Such as not noticing his own weaknesses and openings, because he refuses to listen)
+Solveig - Cousin who Tod looks up to more than anyone outside of immediate family. Role model. Solveig is a formidable presense, fitting her name. She brings warmth to their community, but inside she possesses a burning inner fire that drives her forward. She's prone to burnout at times because of how much she does for others
