@@ -1,18 +1,18 @@
 # Name Meanings
 ## Family Names by Tribe
-### 1
+### 1 - Hjerteblomst Tribe
 Hjerteblomst = Heart Flower
 Solberg = Sun Mountain
 Tårestein = Tearstone
-### 2
+### 2 - Fjelldall Tribe
 Fjelldall = Mountain Valley
 Eikholm = Oak Home
 Hjerteknus = Heartbreaker
-### 3
+### 3 - Veivokter Tribe
 Veivokter = Path Guardian
 Kjaerlighet = Love
 Vinterhart = Winter Heart
-### 4
+### 4 - Skyggeberg Tribe
 Skyggeberg = Shadow Mountain
 Skyggesang = Shadow Song
 Mørkheim = Dark Home
